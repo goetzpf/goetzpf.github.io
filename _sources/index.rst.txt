@@ -145,6 +145,10 @@ Projects that implement interfaces to certain hardware for
 - `catool <https://sourceforge.net/projects/catool-hzb/>`_ [#ME]_ [#HZB_C]_:
   A device support that implements catools programs like "caget", "caput" from
   EPICS Base as C functions.
+- `csm <https://sourceforge.net/projects/csm-hzb/>`_ [#ME]_ [#HZB_C]_:
+  An EPICS independent library and an EPICS record for one and two dimensional
+  functions given by a lookup table. It provides linear interpolation and
+  extrapolation to compute function values.
 - `deviocstats <https://sourceforge.net/projects/deviocstats-hzb/>`_ [#MEC]_ [#HZB_M]_:
   An EPICS device support for IOC statistics and commands.
 - `idcp_can <https://sourceforge.net/projects/idcp-can/>`_ [#ME]_ [#HZB]_:
