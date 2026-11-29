@@ -21,6 +21,20 @@ republished here since they are very old and hard to find anywhere else.
 All projects are have some kind of open source license, the copyright
 holder is described in the project.
 
+About me
+========
+
+I am a Senior Software Engineer at the Helmholtz-Zentrum Berlin with a Master
+of Science in Electrical Engineering. I am neither the Irish Mathematician
+nor the Art Historian with the same name. 
+
+Here are some links with my profile:
+
+- https://gravatar.com/goetzpf
+- https://www.linkedin.com/in/goetz-pfeiffer-59032a411/
+- https://github.com/goetzpf
+- https://sourceforge.net/u/goetzpf/profile
+
 Databases
 =========
 
