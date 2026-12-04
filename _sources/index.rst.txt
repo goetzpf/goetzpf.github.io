@@ -83,6 +83,10 @@ devices such as Particle Accelerators, Large Experiments and major Telescopes.
 
 The following list shows projects that are used for EPICS:
 
+- `archiver-get <https://goetzpf.github.io/archiver-get/>`_ [#ME]_ [#HZB]_:
+  A command-line utility to download Process Variable (PV)
+  data and metadata from an EPICS Archiver Appliance in camonitor (default),
+  aligned table, semicolon-separated CSV, or raw JSON format. 
 - `DM2K <https://github.com/goetzpf/DM2K-HZB>`_ [#MEC]_ [#HZB_C]_: A display manager
   for `EPICS <https://epics-controls.org/>`_. Note that this is legacy code. It
   is not recommended that you use this display manager for new developments.
